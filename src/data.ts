@@ -1,0 +1,101 @@
+import type { CategoryOption, Master } from './types'
+
+export const categories: CategoryOption[] = [
+  { id: 'all', label: 'Barcha ustalar' },
+  { id: 'santexnik', label: 'Santexnik' },
+  { id: 'elektrik', label: 'Elektrik' },
+  { id: 'duradgor', label: 'Duradgor' },
+]
+
+export const masters: Master[] = [
+  {
+    id: 1,
+    name: 'Abduvosid Karimov',
+    specialty: 'Oliy toifali santexnik',
+    location: 'Toshkent, Yunusobod',
+    jobsDone: 450,
+    rating: 4.9,
+    reviews: 156,
+    badgeKind: 'top',
+    badgeLabel: 'TOP MUTAXASSIS',
+    description:
+      "15 yillik tajribaga ega usta. Barcha turdagi santexnika ishlarini kafolat bilan bajaramiz. Sifat va tezlik birinchi o'rinda.",
+    tags: ['#isitish_tizimi', '#montaj'],
+    photo: 'https://lh3.googleusercontent.com/aida-public/AB6AXuABbSQb7g9zmEns-6FNIIcjaBX-IcTrxHom10u_CyXAqxU3v9hFaUXLrECG9YB7yqnbyyEiGO3A-j-66mGojbdX7lpPKVxQH3GormirxOz3Dhygca6xk0Qg4ybiyyuuo4yJigCCD-T9i8tvGCfyQngb60h1hLNBRG3oiIaW5XIeQPLeoghx-gmdZLj0egWEo3qER-ZmGPhoL7zQREByxfBmbXaFJ_YeoeJpJa0JPORlSJc9IeagBmMchA',
+  },
+  {
+    id: 2,
+    name: 'Malika Saidova',
+    specialty: 'Maishiy texnika ustasi',
+    location: 'Toshkent, Mirobod',
+    jobsDone: 210,
+    rating: 4.7,
+    reviews: 89,
+    badgeKind: 'verified',
+    badgeLabel: "UstaBozor kafolati",
+    description:
+      "Kir yuvish mashinalari va idish yuvish mashinalarini sifatli ta'mirlash. Ehtiyot qismlar mavjud. O'z vaqtida kelishni kafolatlayman.",
+    tags: ['#LG_Samsung', "#ta'mirlash"],
+    photo: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDTVTEySWEcF5lypLw2NYoA0f3poW1d1ucTwhTXaZmEce7xIyllspFuPpOg0yD4gPK-36fHfmDpBEOlZSIYp96fUHeV6hatdqU_6rh8sOaRXu-SZWbJ_n50-sHHxNdIcyVuChEE82EqrqdHkLr5S_DChj1oSVgMjJxjiAHndKy6CobqM_1I5dlSfq-r6qktQ5H_oicpl1HNbcd0-imqvqW4eWtaJlTDS18MPNg5W7p_l977Rb3LoIH48Q',
+  },
+  {
+    id: 3,
+    name: 'Rustam aka Omonov',
+    specialty: 'Professional duradgor',
+    location: 'Toshkent viloyati, Chirchiq',
+    jobsDone: 1200,
+    rating: 5.0,
+    reviews: 342,
+    badgeKind: 'honored',
+    badgeLabel: 'Faxriy usta',
+    description:
+      "30 yillik tajribali duradgor. Mebel yasash, eshik va derazalarni ta'mirlash. Har qanday murakkablikdagi yog'och ishlari.",
+    tags: ['#mebel', '#restavratsiya'],
+    photo: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCME4O1MZ6DO7yWzIwNG45fz2SBW-7_Mf-WPTxhldmQ5BWcNO7rIWDQfkqAHAfU8LhpVQCAY05cohB-Ig8VaeD_qUOC1vyuksqt16-3CfKvYUspWlr1cVjmt_ABLgO16u-yvmY7pLGAvLNDah4VMSsc8zmAJD2EQbZovzM1M4yX7fgbBN69f_830tFE1fzM1Krz-DgEAA8WGtXP0L88kANy4THCNC6yNiPcNGjm60kTHYG6mOrcf2GlEA',
+  },
+  {
+    id: 4,
+    name: 'Dilnoza Ergasheva',
+    specialty: 'Maishiy texnika ustasi',
+    location: 'Toshkent, Chilonzor',
+    jobsDone: 380,
+    rating: 4.8,
+    reviews: 121,
+    badgeKind: 'verified',
+    badgeLabel: 'Hujjatlar tasdiqlangan',
+    description:
+      "Kir yuvish mashinalari va idish yuvish mashinalarini sifatli ta'mirlash. Ehtiyot qismlar mavjud. O'z vaqtida kelishni kafolatlayman.",
+    tags: ['#elektr', '#xavfsizlik'],
+    photo: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDTVTEySWEcF5lypLw2NYoA0f3poW1d1ucTwhTXaZmEce7xIyllspFuPpOg0yD4gPK-36fHfmDpBEOlZSIYp96fUHeV6hatdqU_6rh8sOaRXu-SZWbJ_n50-sHHxNdIcyVuChEE82EqrqdHkLr5S_DChj1oSVgMjJxjiAHndKy6CobqM_1I5dlSfq-r6qktQ5H_oicpl1HNbcd0-imqvqW4eWtaJlTDS18MPNg5W7p_l977Rb3LoIH48Q',
+  },
+  {
+    id: 5,
+    name: 'Dilnoza Ergasheva',
+    specialty: 'Interyer bezatuvchisi',
+    location: 'Toshkent, Sergeli',
+    jobsDone: 165,
+    rating: 4.6,
+    reviews: 74,
+    badgeKind: null,
+    badgeLabel: null,
+    description:
+      "Devor qog'ozi yopishtirish, bo'yash va gips karton ishlari. Zamonaviy va klassik dizayn yechimlari taklif qilaman.",
+    tags: ['#dizayn', '#boyash'],
+    photo: 'https://i.pravatar.cc/160?img=45',
+  },
+  {
+    id: 6,
+    name: "Sardor G'ofurov",
+    specialty: 'Konditsioner ustasi',
+    location: 'Toshkent, Yashnobod',
+    jobsDone: 290,
+    rating: 4.8,
+    reviews: 98,
+    badgeKind: 'guarantee',
+    badgeLabel: 'UstaBozor kafolati',
+    description:
+      "Konditsionerlarni o'rnatish, tozalash va gaz to'ldirish xizmatlari. Barcha markalar bilan ishlayman.",
+    tags: ['#konditsioner', '#servis'],
+    photo: 'https://i.pravatar.cc/160?img=14',
+  },
+]
